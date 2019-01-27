@@ -1,0 +1,1 @@
+Use Ubuntu VM to work on mac, some socket connections aren't defined on mac os. Slight issue when processing  MAC address.. :/
